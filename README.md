@@ -1,11 +1,11 @@
-# DevArt Forms for Joomla
+# DevArt Forms
 
 Professional Joomla 6 forms solution designed for contact forms, business inquiries, registrations, feedback, applications, surveys, and high-performance production websites.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.1.2-orange)
-![License](https://img.shields.io/badge/License-GPLv3-red)
+![Release](https://img.shields.io/badge/Version-1.1.3-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
 
@@ -175,7 +175,7 @@ Supports Joomla native update notifications through GitHub.
 
 Update Server:
 
-https://raw.githubusercontent.com/devartgr/joomla-devart-forms/main/update.xml
+https://raw.githubusercontent.com/devartgr/devart-forms/main/update.xml
 
 ---
 
@@ -247,7 +247,20 @@ Not Supported:
 
 # Current Version
 
-**1.1.2**
+**1.1.3**
+
+---
+
+# What's New in 1.1.3
+
+- Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Ship the full GPL-3.0 license text in the repository, package ZIP, and every inner extension ZIP
+- GitHub repository rename URLs: `joomla-devart-forms` → `devart-forms` (update server, info, changelog)
+- Administrator dashboard external hubs (GitHub, JED, Demo) with update-site migration for the renamed update.xml URL
+
+Safe update from 1.1.2.
+
+Package SHA-256: `eeba724b57bc7b718f63a252d5840c2febea9ad8cac21c10b6c8bc81f4505984`
 
 ---
 
@@ -427,13 +440,13 @@ https://devart.gr
 
 GitHub Repository:
 
-https://github.com/devartgr/joomla-devart-forms
+https://github.com/devartgr/devart-forms
 
 ---
 
 # License
 
-GNU General Public License v3.0 (GPLv3)
+GPL-3.0-or-later
 
 ---
 
@@ -444,3 +457,6 @@ This software is provided "as is", without warranty of any kind.
 DevArt shall not be held liable for any damages, data loss, downtime, security incidents, business interruption, loss of profits or other consequences arising from the use or inability to use this software.
 
 Always test updates in a staging environment before deploying to production systems.
+
+DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+Joomla! is a registered trademark of Open Source Matters, Inc.

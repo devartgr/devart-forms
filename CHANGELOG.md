@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.3 — 2026-12-13
+
+- Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Ship the full GPL-3.0 license text in the repository, package ZIP, and every inner extension ZIP
+- GitHub repository rename URLs: `joomla-devart-forms` → `devart-forms` (update server, info, changelog)
+- Administrator dashboard external hubs (GitHub, JED, Demo) with update-site migration for the renamed update.xml URL
+
 ## 1.1.2 — 2026-11-22
 
 ### Added
