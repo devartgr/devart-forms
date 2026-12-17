@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1.4 — 2026-12-17
+
+### Fixed
+- Menu form pages no longer fatal when `id` is sent as an array (`?id[]=1`); the
+  active menu form id is kept and the page returns 200
+- Submit with array `form_id` fails closed with JSON instead of a TypeError 500
+- Administrator list/export filters coerce non-string filter values to empty
+  string instead of TypeError on `(string)` cast
+
+### Changed
+- Replaced deprecated `$db->getQuery(true)` with `$db->createQuery()` across the
+  package (R2-003 / FM-02; no SQL behavior change)
+
 ## 1.1.3 — 2026-12-13
 
 - Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)

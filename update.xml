@@ -6,12 +6,12 @@
         <element>pkg_devartforms</element>
         <type>package</type>
         <client>site</client>
-        <version>1.1.3</version>
+        <version>1.1.4</version>
         <infourl title="DevArt Forms">https://github.com/devartgr/devart-forms</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/devartgr/devart-forms/releases/download/v1.1.3/pkg_devartforms_v1.1.3.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/devartgr/devart-forms/releases/download/v1.1.4/pkg_devartforms_v1.1.4.zip</downloadurl>
         </downloads>
-        <sha256>eeba724b57bc7b718f63a252d5840c2febea9ad8cac21c10b6c8bc81f4505984</sha256>
+        <sha256>374a02387535444979b7a66f255373f9aba5b48f5f5f8c9323c027aabca7e458</sha256>
         <tags>
             <tag>stable</tag>
         </tags>

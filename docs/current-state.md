@@ -4,7 +4,7 @@
 
 Current manifest version:
 
-`1.1.2`
+`1.1.4`
 
 The source contains:
 
@@ -31,6 +31,8 @@ The current source includes:
 - Streaming CSV export and light submissions list
 - Granular submissions ACL (`view` / `export` / `delete`)
 - Per-form Access view level for frontend visibility/submit
+- Scalar-safe public `id` / submit `form_id` handling (array query values
+  no longer TypeError 500)
 - Full language packs for component, module, and content plugin (15 locales;
   machine-generated packs marked for review)
 
@@ -46,8 +48,8 @@ The current source includes:
 
 ## Verification Status
 
-`1.1.2` was validated, built, installed on local Herd sites (`demo3` and
-`joomla6_tests`), exercised with DevArt QA harness (`qa:component` 14/14),
-and confirmed on the VPS. Verified artifact SHA-256:
-`359bde05979a50bd959ac67c6df164a0cdd71aaab58920e6c4b23e55b2b096a6`.
-Public GitHub release: `v1.1.2`.
+`1.1.4` (including R2-003 createQuery rebuild) was validated, built, installed
+on local Herd sites (`demo3` and `joomla6_tests`), exercised with DevArt QA
+harness (`qa:component` 14/14), and confirmed on the VPS. Verified artifact
+SHA-256: `374a02387535444979b7a66f255373f9aba5b48f5f5f8c9323c027aabca7e458`.
+Public GitHub release: `v1.1.4`.

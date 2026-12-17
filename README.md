@@ -4,7 +4,7 @@ Professional Joomla 6 forms solution designed for contact forms, business inquir
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.1.3-orange)
+![Release](https://img.shields.io/badge/Version-1.1.4-orange)
 ![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
@@ -247,7 +247,23 @@ Not Supported:
 
 # Current Version
 
-**1.1.3**
+**1.1.4**
+
+---
+
+# What's New in 1.1.4
+
+- Menu form pages no longer fatal when `id` is sent as an array (`?id[]=1`); the
+  active menu form id is kept and the page returns 200
+- Submit with array `form_id` fails closed with JSON instead of a TypeError 500
+- Administrator list/export filters coerce non-string filter values to empty
+  string instead of TypeError on `(string)` cast
+- Replaced deprecated `$db->getQuery(true)` with `$db->createQuery()` across the
+  package (no SQL behavior change)
+
+Safe update from 1.1.3.
+
+Package SHA-256: `374a02387535444979b7a66f255373f9aba5b48f5f5f8c9323c027aabca7e458`
 
 ---
 
